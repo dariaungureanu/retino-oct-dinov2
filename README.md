@@ -1,5 +1,7 @@
 # Domain-Adaptive Continual Pre-training of DINOv2 for Retinal OCT
 
+**Paper:** [Efficient Domain Adaptation of DINOv2 for Retinal Optical Coherence Tomography Using Limited Self-Supervised Data](https://www.mdpi.com/2227-9059/15/1/6) (*Biomedicines* 2027, 15(1), 6)
+
 This repository accompanies the paper and provides the code for the downstream
 evaluation of a domain-adapted ViT-S/14 backbone on retinal optical coherence
 tomography (OCT): supervised fine-tuning on four labeled tasks, frozen-feature
@@ -153,5 +155,18 @@ python analyse_pretrain/method_cls_similarity.py --help # CLS-patch cosine maps
 
 ## Citation
 
-If you use this code, please cite the accompanying paper. A BibTeX entry will be
-added here upon publication.
+If you use this code, please cite the [accompanying paper](https://www.mdpi.com/2227-9059/15/1/6):
+
+```bibtex
+@article{ungureanu2027efficient,
+  title     = {Efficient Domain Adaptation of {DINOv2} for Retinal Optical Coherence Tomography Using Limited Self-Supervised Data},
+  author    = {Ungureanu, Daria and Nicoara, Simona Delia and Muntean, George and Marginean, Anca Nicoleta},
+  journal   = {Biomedicines},
+  year      = {2027},
+  volume    = {15},
+  number    = {1},
+  pages     = {6},
+  publisher = {MDPI},
+  url       = {https://www.mdpi.com/2227-9059/15/1/6}
+}
+```
